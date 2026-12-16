@@ -5,7 +5,7 @@ A calm Mac home for your day: calendar, tasks and agenda on three frosted sheets
 ![Today](screenshots/1-today.png)
 
 ## Download
-Get the latest `DaybreakCommandCenter-1.0.0.dmg` from [Releases](../../releases/latest), open it and drag the app to Applications. It is signed and notarized by Apple, so it opens normally. Requires macOS 26 or later.
+Get the latest `DaybreakCommandCenter-1.0.1.dmg` from [Releases](../../releases/latest), open it and drag the app to Applications. It is signed and notarized by Apple, so it opens normally. Requires macOS 26 or later.
 
 (Mac App Store link goes here once it is live.)
 
